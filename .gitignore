@@ -1,0 +1,7 @@
+# CI Triage Workflow Artifacts
+artifacts/ci-triage/*.md
+artifacts/ci-triage/*.json
+artifacts/ci-triage/*.log
+
+# Keep directory structure
+!artifacts/ci-triage/.gitkeep
